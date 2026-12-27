@@ -36,6 +36,8 @@ The first three scripts write their output next to themselves, in `src/`. The co
 
 `src/flood.py` is a separate audit script. It writes `floodcast_audit_report.md` to the current folder; that report is not included here.
 
+src/g1_experiment.py is the planned 24-hour model with the water-balance loss. It has been tested on small artificial floods only, and has not been trained on FloodCastBench.
+
 ### FNO+ reproduction
 
 Add `--check` first for a short test of data, memory and speed. Training resumes from the last finished epoch if you run the same command again. The saved run took 2.47 h of training on a GeForce GTX 1050.
