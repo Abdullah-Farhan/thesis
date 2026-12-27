@@ -1,0 +1,5 @@
+# Regenerable data caches and model checkpoints (exceed GitHub 100 MB limit)
+runs/cache/
+*.pt
+*.npy
+__pycache__/
